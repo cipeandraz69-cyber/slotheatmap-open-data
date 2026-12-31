@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "publisher": "SlotHeatMap",
+  "homepage": "https://slotheatmap.com/",
+  "license": "CC BY 4.0 (SlotHeatMap compilation & slot.report adapted names; operator listings credited separately)",
+  "license_url": "https://slotheatmap.com/methodology/#data-license",
+  "reviewed_utc_range": [
+    "2026-12-26",
+    "2026-12-30"
+  ],
+  "coverage": {
+    "games": 608,
+    "core_study_games": 268,
+    "studios": 35,
+    "regulated_operators": 17,
+    "verified_primary_urls": 3050,
+    "studio_baselines": 429,
+    "operator_listing_counts": {
+      "Svenska Spel": 608,
+      "Mecca Games UK": 339,
+      "Danske Spil": 313,
+      "OLG": 268,
+      "Lottomart UK": 222,
+      "MrQ UK": 218,
+      "Borgata Online NJ": 167,
+      "Spin Genie Ontario": 158,
+      "bwin Sweden": 156,
+      "PartyCasino NJ": 140,
+      "Wheel of Fortune NJ": 134,
+      "Borgata Online PA": 129,
+      "PlayAlberta": 70,
+      "BetMGM Ontario": 61,
+      "PlayOJO UK": 43,
+      "Betty.ca": 18,
+      "FanDuel Casino US": 6
+    }
+  },
+  "usa_nj_vs_pa": {
+    "total_us_slots": 203,
+    "borgata_nj_listings": 167,
+    "borgata_pa_listings": 129,
+    "partycasino_nj_listings": 140,
+    "matched_nj_pa_pairs": 110,
+    "identical_pairs": 93,
+    "material_splits_count": 15,
+    "pa_higher_flips_count": 4,
+    "pa_explicit_94_url_slugs": 4,
+    "rounding_precision_diffs": 2
+  },
+  "uk_ukgc": {
+    "total_uk_slots": 477,
+    "mecca_games_uk_listings": 339,
+    "mrq_uk_listings": 218,
+    "playojo_uk_listings": 43,
+    "lottomart_uk_listings": 222,
+    "matched_uk_multi_operator_slots": 247,
+    "three_way_uk_slots": 88,
+    "material_uk_splits_count": 144,
+    "playojo_higher_flips_count": 7
+  },
+  "canada_on_vs_ab": {
+    "playalberta_listings": 70,
+    "olg_vs_playalberta_pairs": 64,
+    "olg_higher_single_pairs": 31,
+    "playalberta_higher_reversals": 3,
+    "crown_equal_pairs": 15,
+    "olg_range_pairs": 15,
+    "ontario_olg_vs_betty_pairs": 18,
+    "ontario_olg_vs_betty_apart": 16
+  },
+  "global_cross_border": {
+    "total_editions": 552,
+    "split_editions": 359,
+    "three_tier_staircases": 55,
+    "equal_editions": 136
+  },
+  "overlap_non_identifiability": {
+    "single_value_listings": 498,
+    "single_operator_repeats": 414,
+    "single_operator_repeat_pct": 83.1,
+    "qualifying_same_day_pairs": 95,
+    "two_operator_double_matches": 41,
+    "two_operator_double_match_pct": 43.2,
+    "olg_range_rows": 38,
+    "svenska_spel_range_rows": 0,
+    "svenska_spel_higher_than_olg": 14
+  },
+  "endpoints": {
+    "openapi_json": "https://slotheatmap.com/openapi.json",
+    "api_catalog": "https://slotheatmap.com/.well-known/api-catalog",
+    "summary_json": "https://slotheatmap.com/data/summary.json",
+    "slots_index_json": "https://slotheatmap.com/data/slots-index.json",
+    "operators_index_json": "https://slotheatmap.com/data/operators-index.json",
+    "top_spreads_json": "https://slotheatmap.com/data/top-spreads.json",
+    "tools_catalog_json": "https://slotheatmap.com/data/tools-catalog.json",
+    "usa_csv": "https://slotheatmap.com/data/usa-rtp.csv",
+    "uk_csv": "https://slotheatmap.com/data/uk-rtp.csv",
+    "canada_csv": "https://slotheatmap.com/data/canada-rtp.csv",
+    "global_csv": "https://slotheatmap.com/data/global-rtp.csv",
+    "operator_csv": "https://slotheatmap.com/data/operator-rtp.csv",
+    "ontario_csv": "https://slotheatmap.com/data/ontario-listings.csv",
+    "llms_txt": "https://slotheatmap.com/llms.txt",
+    "press_kit": "https://slotheatmap.com/press/",
+    "statistics_report": "https://slotheatmap.com/reports/rtp-statistics/"
+  }
+}

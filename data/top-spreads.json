@@ -1,0 +1,1640 @@
+{
+  "schema_version": "1.0",
+  "reviewed_utc": "2026-12-30",
+  "count": 25,
+  "top_spreads": [
+    {
+      "title": "Blood Suckers",
+      "slug": "blood-suckers",
+      "url": "https://slotheatmap.com/slots/blood-suckers/",
+      "studio": "NetEnt",
+      "min_spread_pp": 7.96,
+      "max_spread_pp": 7.96,
+      "classification": "split",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "98.0%",
+          "low": 98.0,
+          "high": 98.0,
+          "date": "2026-12-26",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/netentbloodsuckers"
+        },
+        "Borgata Online PA": {
+          "pct": "98.0%",
+          "low": 98.0,
+          "high": 98.0,
+          "date": "2026-12-26",
+          "source": "https://help.pa.borgataonline.com/en/casino-help/slots/netentbloodsuckers"
+        },
+        "Mecca Games UK": {
+          "pct": "98.00%",
+          "low": 98.0,
+          "high": 98.0,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/blood-suckers"
+        },
+        "PlayOJO UK": {
+          "pct": "90.04%",
+          "low": 90.04,
+          "high": 90.04,
+          "date": "2026-12-27",
+          "source": "https://www.playojo.com/slots/blood-suckers/"
+        },
+        "Lottomart UK": {
+          "pct": "92.04%",
+          "low": 92.04,
+          "high": 92.04,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/blood-suckers"
+        },
+        "BetMGM Ontario": {
+          "pct": "98.0%",
+          "low": 98.0,
+          "high": 98.0,
+          "date": "2026-12-26",
+          "source": "https://help.on.betmgm.ca/en/casino-help/slots/netentbloodsuckers"
+        },
+        "Svenska Spel": {
+          "pct": "94.07%",
+          "low": 94.07,
+          "high": 94.07,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/blood-suckers"
+        },
+        "bwin Sweden": {
+          "pct": "98.0%",
+          "low": 98.0,
+          "high": 98.0,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/netentbloodsuckershtml"
+        },
+        "Danske Spil": {
+          "pct": "98.0%",
+          "low": 98.0,
+          "high": 98.0,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/netentbloodsuckershtml"
+        }
+      }
+    },
+    {
+      "title": "9k YETI",
+      "slug": "9k-yeti",
+      "url": "https://slotheatmap.com/slots/9k-yeti/",
+      "studio": "Yggdrasil",
+      "min_spread_pp": 6.5,
+      "max_spread_pp": 6.5,
+      "classification": "split",
+      "operators": {
+        "Mecca Games UK": {
+          "pct": "95.00%",
+          "low": 95.0,
+          "high": 95.0,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/9k-yeti"
+        },
+        "Lottomart UK": {
+          "pct": "90.50%",
+          "low": 90.5,
+          "high": 90.5,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/9k-yeti"
+        },
+        "Svenska Spel": {
+          "pct": "97%",
+          "low": 97.0,
+          "high": 97.0,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/9k-yeti"
+        }
+      }
+    },
+    {
+      "title": "The Sword and The Grail",
+      "slug": "the-sword-and-the-grail",
+      "url": "https://slotheatmap.com/slots/the-sword-and-the-grail/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.53,
+      "max_spread_pp": 5.53,
+      "classification": "three-tier",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "96.53%",
+          "low": 96.53,
+          "high": 96.53,
+          "date": "2026-12-26",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/pngtheswordandthegrailus"
+        },
+        "PartyCasino NJ": {
+          "pct": "96.53%",
+          "low": 96.53,
+          "high": 96.53,
+          "date": "2026-12-27",
+          "source": "https://help.nj.partycasino.com/en/casino-help/slots/pngtheswordandthegrailus"
+        },
+        "Spin Genie Ontario": {
+          "pct": "91%",
+          "low": 91.0,
+          "high": 91.0,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/the-sword-and-the-grail/"
+        },
+        "Svenska Spel": {
+          "pct": "94.5%",
+          "low": 94.5,
+          "high": 94.5,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/the-sword-and-the-grail"
+        },
+        "bwin Sweden": {
+          "pct": "96.53%",
+          "low": 96.53,
+          "high": 96.53,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pngswordandthegrail"
+        },
+        "Danske Spil": {
+          "pct": "96.53%",
+          "low": 96.53,
+          "high": 96.53,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pngswordandthegrail"
+        }
+      }
+    },
+    {
+      "title": "4 Fantastic Fish",
+      "slug": "4-fantastic-fish",
+      "url": "https://slotheatmap.com/slots/4-fantastic-fish/",
+      "studio": "Yggdrasil",
+      "min_spread_pp": 5.5,
+      "max_spread_pp": 5.5,
+      "classification": "split",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "95%",
+          "low": 95.0,
+          "high": 95.0,
+          "date": "2026-12-27",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/slingo4fantasticfish"
+        },
+        "Borgata Online PA": {
+          "pct": "95%",
+          "low": 95.0,
+          "high": 95.0,
+          "date": "2026-12-27",
+          "source": "https://help.pa.borgataonline.com/en/casino-help/slots/slingo4fantasticfish"
+        },
+        "PartyCasino NJ": {
+          "pct": "95%",
+          "low": 95.0,
+          "high": 95.0,
+          "date": "2026-12-27",
+          "source": "https://help.nj.partycasino.com/en/casino-help/slots/slingo4fantasticfish"
+        },
+        "Wheel of Fortune NJ": {
+          "pct": "95%",
+          "low": 95.0,
+          "high": 95.0,
+          "date": "2026-12-30",
+          "source": "https://help.wheeloffortunecasino.com/en/casino-help/slots/slingo4fantasticfish"
+        },
+        "Lottomart UK": {
+          "pct": "90.50%",
+          "low": 90.5,
+          "high": 90.5,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/4-fantastic-fish"
+        },
+        "Svenska Spel": {
+          "pct": "96%",
+          "low": 96.0,
+          "high": 96.0,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/4-fantastic-fish"
+        },
+        "bwin Sweden": {
+          "pct": "96.0%",
+          "low": 96.0,
+          "high": 96.0,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/ygg4fantasicfish"
+        },
+        "Danske Spil": {
+          "pct": "96.0%",
+          "low": 96.0,
+          "high": 96.0,
+          "date": "2026-12-27",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/ygg4fantasicfish"
+        }
+      }
+    },
+    {
+      "title": "Cat Wilde and the Doom of Dead",
+      "slug": "cat-wilde-and-the-doom-of-dead",
+      "url": "https://slotheatmap.com/slots/cat-wilde-and-the-doom-of-dead/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.29,
+      "max_spread_pp": 5.29,
+      "classification": "three-tier",
+      "operators": {
+        "MrQ UK": {
+          "pct": "94.22%",
+          "low": 94.22,
+          "high": 94.22,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/cat-wilde-and-the-doom-of-dead"
+        },
+        "Lottomart UK": {
+          "pct": "94.22%",
+          "low": 94.22,
+          "high": 94.22,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/cat-wilde-and-the-doom-of-dead"
+        },
+        "Spin Genie Ontario": {
+          "pct": "91%",
+          "low": 91.0,
+          "high": 91.0,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/cat-wilde-and-the-doom-of-dead/"
+        },
+        "Svenska Spel": {
+          "pct": "94.22%",
+          "low": 94.22,
+          "high": 94.22,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/cat-wilde-and-the-doom-of-dead"
+        },
+        "bwin Sweden": {
+          "pct": "96.29%",
+          "low": 96.29,
+          "high": 96.29,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pngcatwildeandthedoomofdead"
+        },
+        "Danske Spil": {
+          "pct": "96.29%",
+          "low": 96.29,
+          "high": 96.29,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pngcatwildeandthedoomofdead"
+        }
+      }
+    },
+    {
+      "title": "Rich Wilde and the Shield of Athena",
+      "slug": "rich-wilde-and-the-shield-of-athena",
+      "url": "https://slotheatmap.com/slots/rich-wilde-and-the-shield-of-athena/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.25,
+      "max_spread_pp": 5.25,
+      "classification": "three-tier",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "96.25%",
+          "low": 96.25,
+          "high": 96.25,
+          "date": "2026-12-27",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/pngrwshieldofathenaus"
+        },
+        "PartyCasino NJ": {
+          "pct": "96.25%",
+          "low": 96.25,
+          "high": 96.25,
+          "date": "2026-12-27",
+          "source": "https://help.nj.partycasino.com/en/casino-help/slots/pngrwshieldofathenaus"
+        },
+        "Lottomart UK": {
+          "pct": "94.25%",
+          "low": 94.25,
+          "high": 94.25,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/rich-wilde-and-the-shield-of-athena"
+        },
+        "Spin Genie Ontario": {
+          "pct": "91%",
+          "low": 91.0,
+          "high": 91.0,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/rich-wilde-and-the-shield-of-athena/"
+        },
+        "Svenska Spel": {
+          "pct": "94.25%",
+          "low": 94.25,
+          "high": 94.25,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/rich-wilde-and-the-shield-of-athena"
+        },
+        "bwin Sweden": {
+          "pct": "96.24%",
+          "low": 96.24,
+          "high": 96.24,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pngrwtheshieldofathens"
+        },
+        "Danske Spil": {
+          "pct": "96.24%",
+          "low": 96.24,
+          "high": 96.24,
+          "date": "2026-12-27",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pngrwtheshieldofathens"
+        }
+      }
+    },
+    {
+      "title": "Book of Dead",
+      "slug": "book-of-dead",
+      "url": "https://slotheatmap.com/slots/book-of-dead/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.21,
+      "max_spread_pp": 5.21,
+      "classification": "split",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "96.20%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-26",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/pngbookofdeadus"
+        },
+        "Borgata Online PA": {
+          "pct": "96.21%",
+          "low": 96.21,
+          "high": 96.21,
+          "date": "2026-12-26",
+          "source": "https://help.pa.borgataonline.com/en/casino-help/slots/pngbookofdead"
+        },
+        "PartyCasino NJ": {
+          "pct": "96.20%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-27",
+          "source": "https://help.nj.partycasino.com/en/casino-help/slots/pngbookofdeadus"
+        },
+        "Mecca Games UK": {
+          "pct": "94.25%",
+          "low": 94.25,
+          "high": 94.25,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/book-of-dead"
+        },
+        "MrQ UK": {
+          "pct": "94.24%",
+          "low": 94.24,
+          "high": 94.24,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/book-of-dead"
+        },
+        "PlayOJO UK": {
+          "pct": "91.00%",
+          "low": 91.0,
+          "high": 91.0,
+          "date": "2026-12-27",
+          "source": "https://www.playojo.com/slots/book-of-dead/"
+        },
+        "Spin Genie Ontario": {
+          "pct": "96.21%",
+          "low": 96.21,
+          "high": 96.21,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/book-of-dead/"
+        },
+        "Svenska Spel": {
+          "pct": "94.25%",
+          "low": 94.25,
+          "high": 94.25,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/book-of-dead"
+        },
+        "bwin Sweden": {
+          "pct": "96.21%",
+          "low": 96.21,
+          "high": 96.21,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pngbookofdead"
+        },
+        "Danske Spil": {
+          "pct": "96.21%",
+          "low": 96.21,
+          "high": 96.21,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pngbookofdead"
+        }
+      }
+    },
+    {
+      "title": "Ankh of Anubis",
+      "slug": "ankh-of-anubis",
+      "url": "https://slotheatmap.com/slots/ankh-of-anubis/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.2,
+      "max_spread_pp": 5.2,
+      "classification": "split",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "96.20%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-27",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/pngankhofanubis1"
+        },
+        "PartyCasino NJ": {
+          "pct": "96.20%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-27",
+          "source": "https://help.nj.partycasino.com/en/casino-help/slots/pngankhofanubis1"
+        },
+        "PlayOJO UK": {
+          "pct": "91.00%",
+          "low": 91.0,
+          "high": 91.0,
+          "date": "2026-12-27",
+          "source": "https://www.playojo.com/slots/ankh-of-anubis/"
+        },
+        "Spin Genie Ontario": {
+          "pct": "96.2%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/ankh-of-anubis/"
+        },
+        "Svenska Spel": {
+          "pct": "94.2%",
+          "low": 94.2,
+          "high": 94.2,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/ankh-of-anubis"
+        },
+        "bwin Sweden": {
+          "pct": "96.20%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pngankhofanubis"
+        },
+        "Danske Spil": {
+          "pct": "96.20%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-27",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pngankhofanubis"
+        }
+      }
+    },
+    {
+      "title": "Fire Joker Freeze",
+      "slug": "fire-joker-freeze",
+      "url": "https://slotheatmap.com/slots/fire-joker-freeze/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.18,
+      "max_spread_pp": 5.18,
+      "classification": "three-tier",
+      "operators": {
+        "Lottomart UK": {
+          "pct": "94.20%",
+          "low": 94.2,
+          "high": 94.2,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/fire-joker-freeze"
+        },
+        "Spin Genie Ontario": {
+          "pct": "91%",
+          "low": 91.0,
+          "high": 91.0,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/fire-joker-freeze/"
+        },
+        "Svenska Spel": {
+          "pct": "94.2%",
+          "low": 94.2,
+          "high": 94.2,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/fire-joker-freeze"
+        },
+        "bwin Sweden": {
+          "pct": "96.18%",
+          "low": 96.18,
+          "high": 96.18,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pngfirejokerfreeze"
+        },
+        "Danske Spil": {
+          "pct": "96.18%",
+          "low": 96.18,
+          "high": 96.18,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pngfirejokerfreeze"
+        }
+      }
+    },
+    {
+      "title": "Big Win Cat",
+      "slug": "big-win-cat",
+      "url": "https://slotheatmap.com/slots/big-win-cat/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.15,
+      "max_spread_pp": 5.15,
+      "classification": "three-tier",
+      "operators": {
+        "Spin Genie Ontario": {
+          "pct": "91%",
+          "low": 91.0,
+          "high": 91.0,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/big-win-cat/"
+        },
+        "Svenska Spel": {
+          "pct": "94.23%",
+          "low": 94.23,
+          "high": 94.23,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/big-win-cat"
+        },
+        "bwin Sweden": {
+          "pct": "96.15%",
+          "low": 96.15,
+          "high": 96.15,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pngbigwincat"
+        },
+        "Danske Spil": {
+          "pct": "96.15%",
+          "low": 96.15,
+          "high": 96.15,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pngbigwincat"
+        }
+      }
+    },
+    {
+      "title": "Fire Joker",
+      "slug": "fire-joker",
+      "url": "https://slotheatmap.com/slots/fire-joker/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.15,
+      "max_spread_pp": 5.15,
+      "classification": "three-tier",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "96.15%",
+          "low": 96.15,
+          "high": 96.15,
+          "date": "2026-12-26",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/pngfirejokerus"
+        },
+        "Borgata Online PA": {
+          "pct": "96.15%",
+          "low": 96.15,
+          "high": 96.15,
+          "date": "2026-12-26",
+          "source": "https://help.pa.borgataonline.com/en/casino-help/slots/pngfirejoker"
+        },
+        "Mecca Games UK": {
+          "pct": "96.15%",
+          "low": 96.15,
+          "high": 96.15,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/fire-joker"
+        },
+        "MrQ UK": {
+          "pct": "96.15%",
+          "low": 96.15,
+          "high": 96.15,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/fire-joker"
+        },
+        "PlayOJO UK": {
+          "pct": "91.00%",
+          "low": 91.0,
+          "high": 91.0,
+          "date": "2026-12-27",
+          "source": "https://www.playojo.com/slots/fire-joker/"
+        },
+        "Lottomart UK": {
+          "pct": "94.23%",
+          "low": 94.23,
+          "high": 94.23,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/fire-joker"
+        },
+        "Spin Genie Ontario": {
+          "pct": "96%",
+          "low": 96.0,
+          "high": 96.0,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/fire-joker/"
+        },
+        "Svenska Spel": {
+          "pct": "94.23%",
+          "low": 94.23,
+          "high": 94.23,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/fire-joker"
+        },
+        "bwin Sweden": {
+          "pct": "96.15%",
+          "low": 96.15,
+          "high": 96.15,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pngfirejoker"
+        },
+        "Danske Spil": {
+          "pct": "96.15%",
+          "low": 96.15,
+          "high": 96.15,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pngfirejoker"
+        }
+      }
+    },
+    {
+      "title": "Legacy of Dead",
+      "slug": "legacy-of-dead",
+      "url": "https://slotheatmap.com/slots/legacy-of-dead/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.07,
+      "max_spread_pp": 5.07,
+      "classification": "split",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "96.55%",
+          "low": 96.55,
+          "high": 96.55,
+          "date": "2026-12-26",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/pnglegacyofdeadus"
+        },
+        "PartyCasino NJ": {
+          "pct": "96.55%",
+          "low": 96.55,
+          "high": 96.55,
+          "date": "2026-12-27",
+          "source": "https://help.nj.partycasino.com/en/casino-help/slots/pnglegacyofdeadus"
+        },
+        "Mecca Games UK": {
+          "pct": "94.51%",
+          "low": 94.51,
+          "high": 94.51,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/legacy-of-dead"
+        },
+        "MrQ UK": {
+          "pct": "94.51%",
+          "low": 94.51,
+          "high": 94.51,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/legacy-of-dead"
+        },
+        "Lottomart UK": {
+          "pct": "91.51%",
+          "low": 91.51,
+          "high": 91.51,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/legacy-of-dead"
+        },
+        "Spin Genie Ontario": {
+          "pct": "96.58%",
+          "low": 96.58,
+          "high": 96.58,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/legacy-of-dead/"
+        },
+        "Svenska Spel": {
+          "pct": "94.51%",
+          "low": 94.51,
+          "high": 94.51,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/legacy-of-dead"
+        },
+        "bwin Sweden": {
+          "pct": "96.58%",
+          "low": 96.58,
+          "high": 96.58,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pnglegacyofdead"
+        },
+        "Danske Spil": {
+          "pct": "96.58%",
+          "low": 96.58,
+          "high": 96.58,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pnglegacyofdead"
+        }
+      }
+    },
+    {
+      "title": "Reactoonz",
+      "slug": "reactoonz",
+      "url": "https://slotheatmap.com/slots/reactoonz/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.02,
+      "max_spread_pp": 5.02,
+      "classification": "split",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "96.51%",
+          "low": 96.51,
+          "high": 96.51,
+          "date": "2026-12-26",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/pngreactoonzus"
+        },
+        "PartyCasino NJ": {
+          "pct": "96.51%",
+          "low": 96.51,
+          "high": 96.51,
+          "date": "2026-12-27",
+          "source": "https://help.nj.partycasino.com/en/casino-help/slots/pngreactoonzus"
+        },
+        "Mecca Games UK": {
+          "pct": "96.51%",
+          "low": 96.51,
+          "high": 96.51,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/reactoonz"
+        },
+        "MrQ UK": {
+          "pct": "94.51%",
+          "low": 94.51,
+          "high": 94.51,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/reactoonz"
+        },
+        "PlayOJO UK": {
+          "pct": "91.49%",
+          "low": 91.49,
+          "high": 91.49,
+          "date": "2026-12-27",
+          "source": "https://www.playojo.com/slots/reactoonz-slot/"
+        },
+        "Lottomart UK": {
+          "pct": "94.51%",
+          "low": 94.51,
+          "high": 94.51,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/reactoonz"
+        },
+        "Spin Genie Ontario": {
+          "pct": "96.51%",
+          "low": 96.51,
+          "high": 96.51,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/reactoonz/"
+        },
+        "Svenska Spel": {
+          "pct": "94.51%",
+          "low": 94.51,
+          "high": 94.51,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/reactoonz"
+        },
+        "bwin Sweden": {
+          "pct": "96.51%",
+          "low": 96.51,
+          "high": 96.51,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pngreactoonz"
+        },
+        "Danske Spil": {
+          "pct": "96.51%",
+          "low": 96.51,
+          "high": 96.51,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pngreactoonz"
+        }
+      }
+    },
+    {
+      "title": "Ghost of Dead",
+      "slug": "ghost-of-dead",
+      "url": "https://slotheatmap.com/slots/ghost-of-dead/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.01,
+      "max_spread_pp": 5.01,
+      "classification": "three-tier",
+      "operators": {
+        "Mecca Games UK": {
+          "pct": "94.22%",
+          "low": 94.22,
+          "high": 94.22,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/ghost-of-dead"
+        },
+        "MrQ UK": {
+          "pct": "94.21%",
+          "low": 94.21,
+          "high": 94.21,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/ghost-of-dead"
+        },
+        "Spin Genie Ontario": {
+          "pct": "91.21%",
+          "low": 91.21,
+          "high": 91.21,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/ghost-of-dead/"
+        },
+        "Svenska Spel": {
+          "pct": "94.21%",
+          "low": 94.21,
+          "high": 94.21,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/ghost-of-dead"
+        },
+        "bwin Sweden": {
+          "pct": "96.22%",
+          "low": 96.22,
+          "high": 96.22,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pngghostofdead"
+        },
+        "Danske Spil": {
+          "pct": "96.22%",
+          "low": 96.22,
+          "high": 96.22,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pngghostofdead"
+        }
+      }
+    },
+    {
+      "title": "Legacy of Egypt",
+      "slug": "legacy-of-egypt",
+      "url": "https://slotheatmap.com/slots/legacy-of-egypt/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.0,
+      "max_spread_pp": 5.0,
+      "classification": "three-tier",
+      "operators": {
+        "Mecca Games UK": {
+          "pct": "94.50%",
+          "low": 94.5,
+          "high": 94.5,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/legacy-of-egypt"
+        },
+        "MrQ UK": {
+          "pct": "94.50%",
+          "low": 94.5,
+          "high": 94.5,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/legacy-of-egypt"
+        },
+        "Lottomart UK": {
+          "pct": "91.50%",
+          "low": 91.5,
+          "high": 91.5,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/legacy-of-egypt"
+        },
+        "Spin Genie Ontario": {
+          "pct": "92%",
+          "low": 92.0,
+          "high": 92.0,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/legacy-of-egypt/"
+        },
+        "Svenska Spel": {
+          "pct": "94.5%",
+          "low": 94.5,
+          "high": 94.5,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/legacy-of-egypt"
+        },
+        "bwin Sweden": {
+          "pct": "96.50%",
+          "low": 96.5,
+          "high": 96.5,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pnglegacyofegypt"
+        },
+        "Danske Spil": {
+          "pct": "96.50%",
+          "low": 96.5,
+          "high": 96.5,
+          "date": "2026-12-27",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pnglegacyofegypt"
+        }
+      }
+    },
+    {
+      "title": "Reactoonz 2",
+      "slug": "reactoonz-2",
+      "url": "https://slotheatmap.com/slots/reactoonz-2/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.0,
+      "max_spread_pp": 5.0,
+      "classification": "split",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "96.20%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-26",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/pngreactoonz2us"
+        },
+        "Borgata Online PA": {
+          "pct": "96.20%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-26",
+          "source": "https://help.pa.borgataonline.com/en/casino-help/slots/pngreactoonz2"
+        },
+        "PartyCasino NJ": {
+          "pct": "96.20%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-27",
+          "source": "https://help.nj.partycasino.com/en/casino-help/slots/pngreactoonz2us"
+        },
+        "MrQ UK": {
+          "pct": "94.20%",
+          "low": 94.2,
+          "high": 94.2,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/reactoonz-2"
+        },
+        "PlayOJO UK": {
+          "pct": "96.2%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-27",
+          "source": "https://www.playojo.com/slots/reactoonz2/"
+        },
+        "Lottomart UK": {
+          "pct": "91.20%",
+          "low": 91.2,
+          "high": 91.2,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/reactoonz-2"
+        },
+        "Svenska Spel": {
+          "pct": "94.2%",
+          "low": 94.2,
+          "high": 94.2,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/reactoonz-2"
+        },
+        "bwin Sweden": {
+          "pct": "96.20%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pngreactoonz2"
+        },
+        "Danske Spil": {
+          "pct": "96.20%",
+          "low": 96.2,
+          "high": 96.2,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pngreactoonz2"
+        }
+      }
+    },
+    {
+      "title": "Scroll of Dead",
+      "slug": "scroll-of-dead",
+      "url": "https://slotheatmap.com/slots/scroll-of-dead/",
+      "studio": "Play'n GO",
+      "min_spread_pp": 5.0,
+      "max_spread_pp": 5.0,
+      "classification": "three-tier",
+      "operators": {
+        "MrQ UK": {
+          "pct": "94.28%",
+          "low": 94.28,
+          "high": 94.28,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/scroll-of-dead"
+        },
+        "Lottomart UK": {
+          "pct": "94.28%",
+          "low": 94.28,
+          "high": 94.28,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/scroll-of-dead"
+        },
+        "Spin Genie Ontario": {
+          "pct": "91.28%",
+          "low": 91.28,
+          "high": 91.28,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/scroll-of-dead/"
+        },
+        "Svenska Spel": {
+          "pct": "94.28%",
+          "low": 94.28,
+          "high": 94.28,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/scroll-of-dead"
+        },
+        "bwin Sweden": {
+          "pct": "96.28%",
+          "low": 96.28,
+          "high": 96.28,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/pngscrollofdead"
+        },
+        "Danske Spil": {
+          "pct": "96.28%",
+          "low": 96.28,
+          "high": 96.28,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/pngscrollofdead"
+        }
+      }
+    },
+    {
+      "title": "Rainbow Jackpots",
+      "slug": "rainbow-jackpots",
+      "url": "https://slotheatmap.com/slots/rainbow-jackpots/",
+      "studio": "Red Tiger",
+      "min_spread_pp": 4.98,
+      "max_spread_pp": 4.98,
+      "classification": "split",
+      "operators": {
+        "Mecca Games UK": {
+          "pct": "90.26%",
+          "low": 90.26,
+          "high": 90.26,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/rainbow-jackpots"
+        },
+        "MrQ UK": {
+          "pct": "93.10%",
+          "low": 93.1,
+          "high": 93.1,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/rainbow-jackpots"
+        },
+        "Lottomart UK": {
+          "pct": "94.13%",
+          "low": 94.13,
+          "high": 94.13,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/rainbow-jackpots"
+        },
+        "Spin Genie Ontario": {
+          "pct": "95.24%",
+          "low": 95.24,
+          "high": 95.24,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/rainbow-jackpots/"
+        },
+        "Svenska Spel": {
+          "pct": "95.17%",
+          "low": 95.17,
+          "high": 95.17,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/rainbow-jackpots"
+        }
+      }
+    },
+    {
+      "title": "Reel Rush",
+      "slug": "reel-rush",
+      "url": "https://slotheatmap.com/slots/reel-rush/",
+      "studio": "NetEnt",
+      "min_spread_pp": 4.95,
+      "max_spread_pp": 4.95,
+      "classification": "split",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "97.0%",
+          "low": 97.0,
+          "high": 97.0,
+          "date": "2026-12-26",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/netentreelrush"
+        },
+        "Borgata Online PA": {
+          "pct": "97.0%",
+          "low": 97.0,
+          "high": 97.0,
+          "date": "2026-12-26",
+          "source": "https://help.pa.borgataonline.com/en/casino-help/slots/netentreelrushtouch"
+        },
+        "PartyCasino NJ": {
+          "pct": "97.0%",
+          "low": 97.0,
+          "high": 97.0,
+          "date": "2026-12-27",
+          "source": "https://help.nj.partycasino.com/en/casino-help/slots/netentreelrush"
+        },
+        "Wheel of Fortune NJ": {
+          "pct": "97.0%",
+          "low": 97.0,
+          "high": 97.0,
+          "date": "2026-12-30",
+          "source": "https://help.wheeloffortunecasino.com/en/casino-help/slots/evoossreelrush"
+        },
+        "Mecca Games UK": {
+          "pct": "96.96%",
+          "low": 96.96,
+          "high": 96.96,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/reel-rush"
+        },
+        "MrQ UK": {
+          "pct": "96.96%",
+          "low": 96.96,
+          "high": 96.96,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/reel-rush"
+        },
+        "PlayOJO UK": {
+          "pct": "92.05%",
+          "low": 92.05,
+          "high": 92.05,
+          "date": "2026-12-27",
+          "source": "https://www.playojo.com/slots/reel-rush/"
+        },
+        "Lottomart UK": {
+          "pct": "92.05%",
+          "low": 92.05,
+          "high": 92.05,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/reel-rush"
+        },
+        "BetMGM Ontario": {
+          "pct": "97.0%",
+          "low": 97.0,
+          "high": 97.0,
+          "date": "2026-12-26",
+          "source": "https://help.on.betmgm.ca/en/casino-help/slots/netentreelrushhtml"
+        },
+        "Svenska Spel": {
+          "pct": "94%",
+          "low": 94.0,
+          "high": 94.0,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/reelrush"
+        },
+        "bwin Sweden": {
+          "pct": "97.0%",
+          "low": 97.0,
+          "high": 97.0,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/netentreelrushhtml"
+        },
+        "Danske Spil": {
+          "pct": "97.0%",
+          "low": 97.0,
+          "high": 97.0,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/netentreelrushhtml"
+        }
+      }
+    },
+    {
+      "title": "Immortal Romance",
+      "slug": "immortal-romance",
+      "url": "https://slotheatmap.com/slots/immortal-romance/",
+      "studio": "Games Global",
+      "min_spread_pp": 4.9,
+      "max_spread_pp": 4.9,
+      "classification": "three-tier",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "96.86%",
+          "low": 96.86,
+          "high": 96.86,
+          "date": "2026-12-26",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/eusmdimmortalromancehtml"
+        },
+        "Borgata Online PA": {
+          "pct": "96.86%",
+          "low": 96.86,
+          "high": 96.86,
+          "date": "2026-12-26",
+          "source": "https://help.pa.borgataonline.com/en/casino-help/slots/eusmdimmortalromancehtml"
+        },
+        "PartyCasino NJ": {
+          "pct": "96.86%",
+          "low": 96.86,
+          "high": 96.86,
+          "date": "2026-12-27",
+          "source": "https://help.nj.partycasino.com/en/casino-help/slots/eusmdimmortalromancehtml"
+        },
+        "Wheel of Fortune NJ": {
+          "pct": "96.86%",
+          "low": 96.86,
+          "high": 96.86,
+          "date": "2026-12-30",
+          "source": "https://help.wheeloffortunecasino.com/en/casino-help/slots/eusmdimmortalromancehtml"
+        },
+        "Mecca Games UK": {
+          "pct": "94.12%",
+          "low": 94.12,
+          "high": 94.12,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/immortal-romance"
+        },
+        "MrQ UK": {
+          "pct": "94.12%",
+          "low": 94.12,
+          "high": 94.12,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/immortal-romance"
+        },
+        "Lottomart UK": {
+          "pct": "92.10%",
+          "low": 92.1,
+          "high": 92.1,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/immortal-romance"
+        },
+        "OLG": {
+          "pct": "94.12%",
+          "low": 94.12,
+          "high": 94.12,
+          "date": "2026-12-29",
+          "source": "https://www.olg.ca/en/casino/play-immortal-romance.html"
+        },
+        "Spin Genie Ontario": {
+          "pct": "96.86%",
+          "low": 96.86,
+          "high": 96.86,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/immortal-romance/"
+        },
+        "Svenska Spel": {
+          "pct": "96.86%",
+          "low": 96.86,
+          "high": 96.86,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/immortal-romance"
+        },
+        "bwin Sweden": {
+          "pct": "97%",
+          "low": 97.0,
+          "high": 97.0,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/mgsimmortalromance"
+        },
+        "Danske Spil": {
+          "pct": "97%",
+          "low": 97.0,
+          "high": 97.0,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/mgsimmortalromance"
+        }
+      }
+    },
+    {
+      "title": "Dazzle Me",
+      "slug": "dazzle-me",
+      "url": "https://slotheatmap.com/slots/dazzle-me/",
+      "studio": "NetEnt",
+      "min_spread_pp": 4.85,
+      "max_spread_pp": 4.85,
+      "classification": "split",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "96.90%",
+          "low": 96.9,
+          "high": 96.9,
+          "date": "2026-12-26",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/netentdazzleme"
+        },
+        "Borgata Online PA": {
+          "pct": "96.90%",
+          "low": 96.9,
+          "high": 96.9,
+          "date": "2026-12-26",
+          "source": "https://help.pa.borgataonline.com/en/casino-help/slots/netentdazzleme"
+        },
+        "Wheel of Fortune NJ": {
+          "pct": "96.90%",
+          "low": 96.9,
+          "high": 96.9,
+          "date": "2026-12-30",
+          "source": "https://help.wheeloffortunecasino.com/en/casino-help/slots/netentdazzleme"
+        },
+        "PlayOJO UK": {
+          "pct": "92.05%",
+          "low": 92.05,
+          "high": 92.05,
+          "date": "2026-12-27",
+          "source": "https://www.playojo.com/slots/dazzle-me/"
+        },
+        "BetMGM Ontario": {
+          "pct": "96.90%",
+          "low": 96.9,
+          "high": 96.9,
+          "date": "2026-12-26",
+          "source": "https://help.on.betmgm.ca/en/casino-help/slots/netentdazzleme"
+        },
+        "Svenska Spel": {
+          "pct": "94%",
+          "low": 94.0,
+          "high": 94.0,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/dazzle-me"
+        },
+        "bwin Sweden": {
+          "pct": "96.90%",
+          "low": 96.9,
+          "high": 96.9,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/netentdazzleme"
+        },
+        "Danske Spil": {
+          "pct": "96.90%",
+          "low": 96.9,
+          "high": 96.9,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/netentdazzleme"
+        }
+      }
+    },
+    {
+      "title": "Dead or Alive",
+      "slug": "dead-or-alive",
+      "url": "https://slotheatmap.com/slots/dead-or-alive/",
+      "studio": "NetEnt",
+      "min_spread_pp": 4.76,
+      "max_spread_pp": 4.76,
+      "classification": "three-tier",
+      "operators": {
+        "Borgata Online NJ": {
+          "pct": "96.82%",
+          "low": 96.82,
+          "high": 96.82,
+          "date": "2026-12-26",
+          "source": "https://help.borgataonline.com/en/casino-help/slots/evoossdeadoralive"
+        },
+        "Borgata Online PA": {
+          "pct": "96.8%",
+          "low": 96.8,
+          "high": 96.8,
+          "date": "2026-12-26",
+          "source": "https://help.pa.borgataonline.com/en/casino-help/slots/netentdeadoralive"
+        },
+        "PartyCasino NJ": {
+          "pct": "96.82%",
+          "low": 96.82,
+          "high": 96.82,
+          "date": "2026-12-27",
+          "source": "https://help.nj.partycasino.com/en/casino-help/slots/evoossdeadoralive"
+        },
+        "Wheel of Fortune NJ": {
+          "pct": "96.8%",
+          "low": 96.8,
+          "high": 96.8,
+          "date": "2026-12-30",
+          "source": "https://help.wheeloffortunecasino.com/en/casino-help/slots/netentdeadoralive"
+        },
+        "Mecca Games UK": {
+          "pct": "96.82%",
+          "low": 96.82,
+          "high": 96.82,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/dead-or-alive"
+        },
+        "PlayOJO UK": {
+          "pct": "92.06%",
+          "low": 92.06,
+          "high": 92.06,
+          "date": "2026-12-27",
+          "source": "https://www.playojo.com/slots/dead-or-alive/"
+        },
+        "Lottomart UK": {
+          "pct": "96.82%",
+          "low": 96.82,
+          "high": 96.82,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/dead-or-alive"
+        },
+        "PlayAlberta": {
+          "pct": "95.03%",
+          "low": 95.03,
+          "high": 95.03,
+          "date": "2026-12-26",
+          "source": "https://playalberta.ca/games/dead-or-alive"
+        },
+        "BetMGM Ontario": {
+          "pct": "96.8%",
+          "low": 96.8,
+          "high": 96.8,
+          "date": "2026-12-26",
+          "source": "https://help.on.betmgm.ca/en/casino-help/slots/netentdeadoralive"
+        },
+        "Svenska Spel": {
+          "pct": "94%",
+          "low": 94.0,
+          "high": 94.0,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/dead-or-alive"
+        },
+        "bwin Sweden": {
+          "pct": "96.8%",
+          "low": 96.8,
+          "high": 96.8,
+          "date": "2026-12-30",
+          "source": "https://help.bwin.se/en/casino-help/slots/netentdeadoralive"
+        },
+        "Danske Spil": {
+          "pct": "96.8%",
+          "low": 96.8,
+          "high": 96.8,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/netentdeadoralive"
+        }
+      }
+    },
+    {
+      "title": "Floating Dragon",
+      "slug": "floating-dragon",
+      "url": "https://slotheatmap.com/slots/floating-dragon/",
+      "studio": "Pragmatic Play",
+      "min_spread_pp": 4.71,
+      "max_spread_pp": 4.71,
+      "classification": "split",
+      "operators": {
+        "MrQ UK": {
+          "pct": "94.62%",
+          "low": 94.62,
+          "high": 94.62,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/floating-dragon"
+        },
+        "Lottomart UK": {
+          "pct": "92.00%",
+          "low": 92.0,
+          "high": 92.0,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/floating-dragon"
+        },
+        "OLG": {
+          "pct": "96.71%",
+          "low": 96.71,
+          "high": 96.71,
+          "date": "2026-12-29",
+          "source": "https://www.olg.ca/en/casino/play-floating-dragon.html"
+        },
+        "PlayAlberta": {
+          "pct": "95.67%",
+          "low": 95.67,
+          "high": 95.67,
+          "date": "2026-12-26",
+          "source": "https://playalberta.ca/games/floating-dragon"
+        },
+        "Spin Genie Ontario": {
+          "pct": "96.71%",
+          "low": 96.71,
+          "high": 96.71,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/floating-dragon/"
+        },
+        "Svenska Spel": {
+          "pct": "94.62%",
+          "low": 94.62,
+          "high": 94.62,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/floating-dragon"
+        },
+        "Danske Spil": {
+          "pct": "96.71%",
+          "low": 96.71,
+          "high": 96.71,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/prgfloatingdragon"
+        }
+      }
+    },
+    {
+      "title": "Big Bass Bonanza",
+      "slug": "big-bass-bonanza",
+      "url": "https://slotheatmap.com/slots/big-bass-bonanza/",
+      "studio": "Pragmatic Play",
+      "min_spread_pp": 4.66,
+      "max_spread_pp": 4.66,
+      "classification": "split",
+      "operators": {
+        "Mecca Games UK": {
+          "pct": "94.50%",
+          "low": 94.5,
+          "high": 94.5,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/big-bass-bonanza"
+        },
+        "MrQ UK": {
+          "pct": "94.02%",
+          "low": 94.02,
+          "high": 94.02,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/big-bass-bonanza"
+        },
+        "Lottomart UK": {
+          "pct": "92.05%",
+          "low": 92.05,
+          "high": 92.05,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/big-bass-bonanza"
+        },
+        "OLG": {
+          "pct": "96.71%",
+          "low": 96.71,
+          "high": 96.71,
+          "date": "2026-12-30",
+          "source": "https://www.olg.ca/en/casino/play-big-bass-bonanza.html"
+        },
+        "PlayAlberta": {
+          "pct": "95.67%",
+          "low": 95.67,
+          "high": 95.67,
+          "date": "2026-12-26",
+          "source": "https://playalberta.ca/games/big-bass-bonanza"
+        },
+        "Betty.ca": {
+          "pct": "95.67%",
+          "low": 95.67,
+          "high": 95.67,
+          "date": "2026-12-30",
+          "source": "https://betty.ca/games/big-bass-bonanza"
+        },
+        "Spin Genie Ontario": {
+          "pct": "96.71%",
+          "low": 96.71,
+          "high": 96.71,
+          "date": "2026-12-30",
+          "source": "https://on.spingenie.ca/slots/big-bass-bonanza/"
+        },
+        "Svenska Spel": {
+          "pct": "94.02%",
+          "low": 94.02,
+          "high": 94.02,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/big-bass-bonanza?returnUrl=%2Fcasino"
+        },
+        "Danske Spil": {
+          "pct": "96.71%",
+          "low": 96.71,
+          "high": 96.71,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/prgbigbassbonanza"
+        }
+      }
+    },
+    {
+      "title": "Big Bass Splash",
+      "slug": "big-bass-splash",
+      "url": "https://slotheatmap.com/slots/big-bass-splash/",
+      "studio": "Pragmatic Play",
+      "min_spread_pp": 4.66,
+      "max_spread_pp": 4.66,
+      "classification": "three-tier",
+      "operators": {
+        "Mecca Games UK": {
+          "pct": "94.60%",
+          "low": 94.6,
+          "high": 94.6,
+          "date": "2026-12-27",
+          "source": "https://www.meccagames.com/games/big-bass-splash"
+        },
+        "MrQ UK": {
+          "pct": "94.60%",
+          "low": 94.6,
+          "high": 94.6,
+          "date": "2026-12-27",
+          "source": "https://mrq.com/slots-and-games/big-bass-splash"
+        },
+        "Lottomart UK": {
+          "pct": "92.05%",
+          "low": 92.05,
+          "high": 92.05,
+          "date": "2026-12-30",
+          "source": "https://lottomart.com/games/big-bass-splash"
+        },
+        "OLG": {
+          "pct": "96.71%",
+          "low": 96.71,
+          "high": 96.71,
+          "date": "2026-12-29",
+          "source": "https://www.olg.ca/en/casino/play-big-bass-splash.html"
+        },
+        "PlayAlberta": {
+          "pct": "95.67%",
+          "low": 95.67,
+          "high": 95.67,
+          "date": "2026-12-26",
+          "source": "https://playalberta.ca/games/big-bass-splash"
+        },
+        "Svenska Spel": {
+          "pct": "94.6%",
+          "low": 94.6,
+          "high": 94.6,
+          "date": "2026-12-30",
+          "source": "https://spela.svenskaspel.se/casino/info/big-bass-splash"
+        },
+        "Danske Spil": {
+          "pct": "95.67%",
+          "low": 95.67,
+          "high": 95.67,
+          "date": "2026-12-26",
+          "source": "https://help.danskespil.dk/en/casino-help/slots/prgbigbasssplash"
+        }
+      }
+    }
+  ]
+}
