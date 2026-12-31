@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Canada&#x27;s Regulated Slot RTP Spread: Ontario vs. Alberta">
+  <defs>
+    <style>
+      .f { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'Cascadia Mono', 'Consolas', monospace; font-variant-numeric: tabular-nums; }
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="#0b111b"/>
+  <rect x="28" y="24" width="1224" height="672" rx="18" fill="#111a29" stroke="#23324a" stroke-width="1.5"/>
+  <rect x="60" y="50" width="10" height="24" rx="3" fill="#38bdf8"/>
+  <text x="80" y="68" class="f" font-size="13.5" font-weight="700" letter-spacing="1.35" fill="#38bdf8">SLOTHEATMAP.COM · PRIMARY-SOURCE REGULATED RTP AUDIT (DEC 2026 · 608 SLOTS · 12 PORTALS)</text>
+  <text x="60" y="112" class="f" font-size="30.5" font-weight="800" fill="#f1f5f9">Canada&#x27;s Regulated Slot RTP Spread: Ontario vs. Alberta</text>
+  <text x="60" y="142" class="f" font-size="15.5" font-weight="500" fill="#94a3b8">Crown-vs-Crown (OLG ON vs. PlayAlberta AGLC) &amp; private Ontario (Betty.ca; +61 BetMGM ON listings audited) · staircases up to 2.50 pp</text>
+  <line x1="60" y1="162" x2="1220" y2="162" stroke="#23324a" stroke-width="1.2"/>
+  <circle cx="68" cy="188" r="7" fill="#38bdf8"/>
+  <text x="84" y="193" class="f" font-size="13.5" font-weight="600" fill="#f1f5f9">OLG (Ontario Crown)</text>
+  <circle cx="268" cy="188" r="7" fill="#34d399"/>
+  <text x="284" y="193" class="f" font-size="13.5" font-weight="600" fill="#f1f5f9">PlayAlberta (AGLC Crown)</text>
+  <circle cx="496" cy="188" r="7" fill="#fb7185"/>
+  <text x="512" y="193" class="f" font-size="13.5" font-weight="600" fill="#f1f5f9">Betty.ca (Private iGO ON)</text>
+  <text x="1220" y="193" text-anchor="end" class="f" font-size="12.5" fill="#94a3b8">64 Crown pairs · 31 OLG &gt; AB · 3 AB &gt; OLG · 15 equal</text>
+  <line x1="480.9" y1="214" x2="480.9" y2="616" stroke="#1c2940" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="480.9" y="635" text-anchor="middle" class="m" font-size="12.5" fill="#64748b">94.0%</text>
+  <line x1="577.6" y1="214" x2="577.6" y2="616" stroke="#1c2940" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="577.6" y="635" text-anchor="middle" class="m" font-size="12.5" fill="#64748b">94.5%</text>
+  <line x1="674.2" y1="214" x2="674.2" y2="616" stroke="#1c2940" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="674.2" y="635" text-anchor="middle" class="m" font-size="12.5" fill="#64748b">95.0%</text>
+  <line x1="770.8" y1="214" x2="770.8" y2="616" stroke="#1c2940" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="770.8" y="635" text-anchor="middle" class="m" font-size="12.5" fill="#64748b">95.5%</text>
+  <line x1="867.4" y1="214" x2="867.4" y2="616" stroke="#1c2940" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="867.4" y="635" text-anchor="middle" class="m" font-size="12.5" fill="#64748b">96.0%</text>
+  <line x1="964.1" y1="214" x2="964.1" y2="616" stroke="#1c2940" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="964.1" y="635" text-anchor="middle" class="m" font-size="12.5" fill="#64748b">96.5%</text>
+  <text x="70" y="245" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Gates of Olympus Xmas 1000</text>
+  <line x1="480.9" y1="243" x2="964.1" y2="243" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="480.9" cy="243" r="7" fill="#fb7185" stroke="#111a29" stroke-width="2"/>
+  <text x="469.9" y="247" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#fb7185">94%</text>
+  <circle cx="674.2" cy="243" r="7.5" fill="#34d399" stroke="#111a29" stroke-width="2"/>
+  <text x="674.2" y="233" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#34d399">95.00%</text>
+  <circle cx="964.1" cy="243" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <text x="976.1" y="247" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#38bdf8">96.5%</text>
+  <text x="1212" y="245" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#f1f5f9">2.50 pp</text>
+  <rect x="56" y="262" width="1168" height="36" rx="6" fill="#182438" fill-opacity="0.45"/>
+  <text x="70" y="285" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Starlight Princess 1000</text>
+  <line x1="480.9" y1="283" x2="964.1" y2="283" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="480.9" cy="283" r="7" fill="#fb7185" stroke="#111a29" stroke-width="2"/>
+  <text x="469.9" y="287" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#fb7185">94%</text>
+  <circle cx="674.2" cy="283" r="7.5" fill="#34d399" stroke="#111a29" stroke-width="2"/>
+  <text x="674.2" y="273" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#34d399">95%</text>
+  <circle cx="964.1" cy="283" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <text x="976.1" y="287" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#38bdf8">96.5%</text>
+  <text x="1212" y="285" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#f1f5f9">2.50 pp</text>
+  <text x="70" y="325" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Gates of Olympus 1000</text>
+  <line x1="480.9" y1="323" x2="964.1" y2="323" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="480.9" cy="323" r="7" fill="#fb7185" stroke="#111a29" stroke-width="2"/>
+  <text x="469.9" y="327" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#fb7185">94%</text>
+  <circle cx="674.2" cy="323" r="7.5" fill="#34d399" stroke="#111a29" stroke-width="2"/>
+  <text x="674.2" y="313" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#34d399">95.00%</text>
+  <circle cx="964.1" cy="323" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <text x="976.1" y="327" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#38bdf8">96.49–96.5%</text>
+  <text x="1212" y="325" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#f1f5f9">2.50 pp</text>
+  <rect x="56" y="342" width="1168" height="36" rx="6" fill="#182438" fill-opacity="0.45"/>
+  <text x="70" y="365" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Sugar Rush Super Scatter</text>
+  <line x1="581.4" y1="363" x2="979.5" y2="363" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="581.4" cy="363" r="7" fill="#fb7185" stroke="#111a29" stroke-width="2"/>
+  <text x="570.4" y="367" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#fb7185">94.52%</text>
+  <circle cx="776.6" cy="363" r="7.5" fill="#34d399" stroke="#111a29" stroke-width="2"/>
+  <text x="776.6" y="353" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#34d399">95.53%</text>
+  <circle cx="979.5" cy="363" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <text x="991.5" y="367" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#38bdf8">96.58%</text>
+  <text x="1212" y="365" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#f1f5f9">2.06 pp</text>
+  <text x="70" y="405" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Sweet Bonanza 1000</text>
+  <line x1="579.5" y1="403" x2="969.9" y2="403" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="579.5" cy="403" r="7" fill="#fb7185" stroke="#111a29" stroke-width="2"/>
+  <text x="568.5" y="407" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#fb7185">94.51%</text>
+  <circle cx="774.7" cy="403" r="7.5" fill="#34d399" stroke="#111a29" stroke-width="2"/>
+  <text x="774.7" y="393" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#34d399">95.52%</text>
+  <circle cx="969.9" cy="403" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <text x="981.9" y="407" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#38bdf8">96.53%</text>
+  <text x="1212" y="405" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#f1f5f9">2.02 pp</text>
+  <rect x="56" y="422" width="1168" height="36" rx="6" fill="#182438" fill-opacity="0.45"/>
+  <text x="70" y="445" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Donny and Danny</text>
+  <line x1="548.6" y1="440" x2="923.5" y2="440" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="548.6" cy="440" r="7.5" fill="#34d399" stroke="#111a29" stroke-width="2"/>
+  <text x="536.6" y="444" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#34d399">AB 94.35%</text>
+  <circle cx="923.5" cy="440" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <text x="935.5" y="444" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#38bdf8">96.29%</text>
+  <text x="1212" y="445" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#f1f5f9">1.94 pp</text>
+  <line x1="60" y1="469" x2="1220" y2="469" stroke="#34d399" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text x="68" y="486" class="f" font-size="11.5" font-weight="800" letter-spacing="1.15" fill="#34d399">ALBERTA CROWN HIGHER — 3 VERIFIED PLAYALBERTA &gt; OLG REVERSALS</text>
+  <rect x="56" y="494" width="1168" height="36" rx="7" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="70" y="517" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Supreme Zeus</text>
+  <line x1="538.9" y1="512" x2="942.8" y2="512" stroke="#34d399" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="942.8" cy="512" r="7.5" fill="#34d399" stroke="#111a29" stroke-width="2"/>
+  <text x="954.8" y="516" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#34d399">AB 96.39%</text>
+  <circle cx="538.9" cy="512" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <text x="526.9" y="516" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#38bdf8">OLG 94.3%</text>
+  <text x="1212" y="517" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#34d399">+2.09 pp AB</text>
+  <rect x="56" y="534" width="1168" height="36" rx="7" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="70" y="557" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Divine Fortune Black</text>
+  <line x1="508.0" y1="552" x2="882.9" y2="552" stroke="#34d399" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="882.9" cy="552" r="7.5" fill="#34d399" stroke="#111a29" stroke-width="2"/>
+  <text x="894.9" y="556" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#34d399">AB 96.08%</text>
+  <circle cx="508.0" cy="552" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <text x="496.0" y="556" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#38bdf8">OLG 94.14%</text>
+  <text x="1212" y="557" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#34d399">+1.94 pp AB</text>
+  <rect x="56" y="574" width="1168" height="36" rx="7" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="70" y="597" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Starburst</text>
+  <line x1="683.9" y1="592" x2="884.8" y2="592" stroke="#34d399" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="884.8" cy="592" r="7.5" fill="#34d399" stroke="#111a29" stroke-width="2"/>
+  <text x="896.8" y="596" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#34d399">AB/Betty 96.09%</text>
+  <circle cx="683.9" cy="592" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <text x="671.9" y="596" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#38bdf8">OLG 95.05%</text>
+  <text x="1212" y="597" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#34d399">+1.04 pp AB</text>
+  <line x1="60" y1="648" x2="1220" y2="648" stroke="#23324a" stroke-width="1"/>
+  <text x="60" y="674" class="f" font-size="12" fill="#64748b">Source: olg.ca (268), playalberta.ca (70), betty.ca (24) &amp; help.on.betmgm.ca (61), Dec 25–26, 2026 UTC. 15 OLG pairs list narrow ranges.</text>
+  <text x="1220" y="674" text-anchor="end" class="m" font-size="12.5" font-weight="600" fill="#94a3b8">slotheatmap.com/press/ · CC BY 4.0</text>
+</svg>

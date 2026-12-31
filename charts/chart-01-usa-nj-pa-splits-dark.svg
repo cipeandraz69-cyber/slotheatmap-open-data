@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Same US Casino Brand, Different RTP Across State Lines">
+  <defs>
+    <style>
+      .f { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'Cascadia Mono', 'Consolas', monospace; font-variant-numeric: tabular-nums; }
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="#0b111b"/>
+  <rect x="28" y="24" width="1224" height="672" rx="18" fill="#111a29" stroke="#23324a" stroke-width="1.5"/>
+  <rect x="60" y="50" width="10" height="24" rx="3" fill="#38bdf8"/>
+  <text x="80" y="68" class="f" font-size="13.5" font-weight="700" letter-spacing="1.35" fill="#38bdf8">SLOTHEATMAP.COM · PRIMARY-SOURCE REGULATED RTP AUDIT (DEC 2026 · 608 SLOTS · 12 PORTALS)</text>
+  <text x="60" y="112" class="f" font-size="30.5" font-weight="800" fill="#f1f5f9">Same US Casino Brand, Different RTP Across State Lines</text>
+  <text x="60" y="142" class="f" font-size="15.5" font-weight="500" fill="#94a3b8">Borgata Online NJ vs. PA · 15 material splits (up to 2.00 pp) &amp; 4 PA-higher flips across 110 matched pairs · 3 US portals incl. PartyCasino NJ</text>
+  <line x1="60" y1="162" x2="1220" y2="162" stroke="#23324a" stroke-width="1.2"/>
+  <circle cx="68" cy="188" r="7" fill="#38bdf8"/>
+  <text x="84" y="193" class="f" font-size="13.5" font-weight="600" fill="#f1f5f9">Borgata NJ (167)</text>
+  <circle cx="232" cy="188" r="7" fill="#fbbf24"/>
+  <text x="248" y="193" class="f" font-size="13.5" font-weight="600" fill="#f1f5f9">Borgata PA (129)</text>
+  <rect x="394" y="175" width="322" height="26" rx="6" fill="#182438" stroke="#34d399" stroke-width="1"/>
+  <text x="555" y="193" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#34d399">15 MATERIAL SPLITS · 4 PA-HIGHER FLIPS</text>
+  <text x="1220" y="193" text-anchor="end" class="f" font-size="12.5" fill="#94a3b8">93/110 equal · PartyCasino NJ (140) matches NJ 15/15</text>
+  <line x1="500.3" y1="214" x2="500.3" y2="616" stroke="#1c2940" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="500.3" y="635" text-anchor="middle" class="m" font-size="12.5" fill="#64748b">92.0%</text>
+  <line x1="607.0" y1="214" x2="607.0" y2="616" stroke="#1c2940" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="607.0" y="635" text-anchor="middle" class="m" font-size="12.5" fill="#64748b">93.0%</text>
+  <line x1="713.7" y1="214" x2="713.7" y2="616" stroke="#1c2940" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="713.7" y="635" text-anchor="middle" class="m" font-size="12.5" fill="#64748b">94.0%</text>
+  <line x1="820.3" y1="214" x2="820.3" y2="616" stroke="#1c2940" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="820.3" y="635" text-anchor="middle" class="m" font-size="12.5" fill="#64748b">95.0%</text>
+  <line x1="927.0" y1="214" x2="927.0" y2="616" stroke="#1c2940" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="927.0" y="635" text-anchor="middle" class="m" font-size="12.5" fill="#64748b">96.0%</text>
+  <line x1="1033.7" y1="214" x2="1033.7" y2="616" stroke="#1c2940" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="1033.7" y="635" text-anchor="middle" class="m" font-size="12.5" fill="#64748b">97.0%</text>
+  <rect x="56" y="218" width="1168" height="34" rx="7" fill="#fb7185" fill-opacity="0.08" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="70" y="234" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Hyper Gold</text>
+  <text x="70" y="247.5" class="m" font-size="10.5" font-weight="600" fill="#fb7185">Games Global · PA slug: eusmdhypergold92</text>
+  <line x1="537.7" y1="235" x2="751.0" y2="235" stroke="#fb7185" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="751.0" cy="235" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <circle cx="537.7" cy="235" r="7.5" fill="#fbbf24" stroke="#111a29" stroke-width="2"/>
+  <text x="525.7" y="239.5" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#fbbf24">PA 92.35%</text>
+  <text x="763.0" y="239.5" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#38bdf8">NJ 94.35%</text>
+  <text x="1212" y="239.5" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#fb7185">+2.00 pp NJ</text>
+  <rect x="56" y="255" width="1168" height="34" rx="7" fill="#fb7185" fill-opacity="0.08" stroke="#fb7185" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="70" y="271" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Queen of Alexandria</text>
+  <text x="70" y="284.5" class="m" font-size="10.5" font-weight="600" fill="#fb7185">Games Global · PA slug: eusmdqueenofalexa92</text>
+  <line x1="500.3" y1="272" x2="713.7" y2="272" stroke="#fb7185" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="713.7" cy="272" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <circle cx="500.3" cy="272" r="7.5" fill="#fbbf24" stroke="#111a29" stroke-width="2"/>
+  <text x="488.3" y="276.5" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#fbbf24">PA 92.00%</text>
+  <text x="725.7" y="276.5" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#38bdf8">NJ 94.00%</text>
+  <text x="1212" y="276.5" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#fb7185">+2.00 pp NJ</text>
+  <text x="70" y="308" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Aliens Among Us</text>
+  <text x="70" y="321.5" class="m" font-size="10.5" font-weight="600" fill="#fb7185">Hacksaw Gaming · PA slug: nyxaliensamongus94</text>
+  <line x1="713.7" y1="309" x2="820.3" y2="309" stroke="#38bdf8" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="820.3" cy="309" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <circle cx="713.7" cy="309" r="7.5" fill="#fbbf24" stroke="#111a29" stroke-width="2"/>
+  <text x="701.7" y="313.5" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#fbbf24">PA 94.00%</text>
+  <text x="832.3" y="313.5" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#38bdf8">NJ 95.00%</text>
+  <text x="1212" y="313.5" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#f1f5f9">+1.00 pp NJ</text>
+  <rect x="56" y="329" width="1168" height="34" rx="6" fill="#182438" fill-opacity="0.45"/>
+  <text x="70" y="345" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Le Prechaun</text>
+  <text x="70" y="358.5" class="m" font-size="10.5" font-weight="600" fill="#fb7185">Hacksaw Gaming · PA slug: nyxleprechaun94</text>
+  <line x1="743.5" y1="346" x2="850.2" y2="346" stroke="#38bdf8" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="850.2" cy="346" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <circle cx="743.5" cy="346" r="7.5" fill="#fbbf24" stroke="#111a29" stroke-width="2"/>
+  <text x="731.5" y="350.5" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#fbbf24">PA 94.28%</text>
+  <text x="862.2" y="350.5" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#38bdf8">NJ 95.28%</text>
+  <text x="1212" y="350.5" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#f1f5f9">+1.00 pp NJ</text>
+  <text x="70" y="382" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Minted Mike</text>
+  <text x="70" y="395.5" class="m" font-size="10.5" font-weight="600" fill="#fb7185">Hacksaw Gaming · PA slug: nyxmintedmike94</text>
+  <line x1="746.7" y1="383" x2="853.4" y2="383" stroke="#38bdf8" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="853.4" cy="383" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <circle cx="746.7" cy="383" r="7.5" fill="#fbbf24" stroke="#111a29" stroke-width="2"/>
+  <text x="734.7" y="387.5" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#fbbf24">PA 94.31%</text>
+  <text x="865.4" y="387.5" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#38bdf8">NJ 95.31%</text>
+  <text x="1212" y="387.5" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#f1f5f9">+1.00 pp NJ</text>
+  <rect x="56" y="403" width="1168" height="34" rx="6" fill="#182438" fill-opacity="0.45"/>
+  <text x="70" y="419" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Nitro Nights</text>
+  <text x="70" y="432.5" class="m" font-size="10.5" font-weight="600" fill="#64748b">Hacksaw Gaming</text>
+  <line x1="713.7" y1="420" x2="820.3" y2="420" stroke="#38bdf8" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="820.3" cy="420" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <circle cx="713.7" cy="420" r="7.5" fill="#fbbf24" stroke="#111a29" stroke-width="2"/>
+  <text x="701.7" y="424.5" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#fbbf24">PA 94.00%</text>
+  <text x="832.3" y="424.5" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#38bdf8">NJ 95.00%</text>
+  <text x="1212" y="424.5" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#f1f5f9">+1.00 pp NJ</text>
+  <line x1="60" y1="447" x2="1220" y2="447" stroke="#34d399" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text x="68" y="463" class="f" font-size="11.5" font-weight="800" letter-spacing="1.15" fill="#34d399">PENNSYLVANIA HIGHER — ALL 4 VERIFIED BORGATA PA &gt; NJ REVERSALS</text>
+  <rect x="56" y="470" width="1168" height="34" rx="7" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.40" stroke-width="1"/>
+  <text x="70" y="486" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Klowns</text>
+  <text x="70" y="499.5" class="m" font-size="10.5" font-weight="600" fill="#34d399">Hacksaw Gaming · PA higher flip</text>
+  <line x1="842.7" y1="487" x2="954.7" y2="487" stroke="#34d399" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="842.7" cy="487" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <circle cx="954.7" cy="487" r="7.5" fill="#fbbf24" stroke="#111a29" stroke-width="2"/>
+  <text x="830.7" y="491.5" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#38bdf8">NJ 95.21%</text>
+  <text x="966.7" y="491.5" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#34d399">PA 96.26%</text>
+  <text x="1212" y="491.5" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#34d399">+1.05 pp PA</text>
+  <rect x="56" y="507" width="1168" height="34" rx="7" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.40" stroke-width="1"/>
+  <text x="70" y="523" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Le Clubber</text>
+  <text x="70" y="536.5" class="m" font-size="10.5" font-weight="600" fill="#34d399">Hacksaw Gaming · PA higher flip</text>
+  <line x1="856.6" y1="524" x2="963.3" y2="524" stroke="#34d399" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="856.6" cy="524" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <circle cx="963.3" cy="524" r="7.5" fill="#fbbf24" stroke="#111a29" stroke-width="2"/>
+  <text x="844.6" y="528.5" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#38bdf8">NJ 95.34%</text>
+  <text x="975.3" y="528.5" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#34d399">PA 96.34%</text>
+  <text x="1212" y="528.5" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#34d399">+1.00 pp PA</text>
+  <rect x="56" y="544" width="1168" height="34" rx="7" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.40" stroke-width="1"/>
+  <text x="70" y="560" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Phoenix Duel Reels</text>
+  <text x="70" y="573.5" class="m" font-size="10.5" font-weight="600" fill="#34d399">Hacksaw Gaming · PA higher flip</text>
+  <line x1="851.3" y1="561" x2="955.8" y2="561" stroke="#34d399" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="851.3" cy="561" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <circle cx="955.8" cy="561" r="7.5" fill="#fbbf24" stroke="#111a29" stroke-width="2"/>
+  <text x="839.3" y="565.5" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#38bdf8">NJ 95.29%</text>
+  <text x="967.8" y="565.5" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#34d399">PA 96.27%</text>
+  <text x="1212" y="565.5" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#34d399">+0.98 pp PA</text>
+  <rect x="56" y="581" width="1168" height="34" rx="7" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.40" stroke-width="1"/>
+  <text x="70" y="597" class="f" font-size="14.5" font-weight="700" fill="#f1f5f9">Marlin Masters</text>
+  <text x="70" y="610.5" class="m" font-size="10.5" font-weight="600" fill="#34d399">Hacksaw Gaming · PA higher flip</text>
+  <line x1="849.1" y1="598" x2="952.6" y2="598" stroke="#34d399" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="849.1" cy="598" r="7.5" fill="#38bdf8" stroke="#111a29" stroke-width="2"/>
+  <circle cx="952.6" cy="598" r="7.5" fill="#fbbf24" stroke="#111a29" stroke-width="2"/>
+  <text x="837.1" y="602.5" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#38bdf8">NJ 95.27%</text>
+  <text x="964.6" y="602.5" text-anchor="start" class="m" font-size="12" font-weight="700" fill="#34d399">PA 96.24%</text>
+  <text x="1212" y="602.5" text-anchor="end" class="m" font-size="13.5" font-weight="800" fill="#34d399">+0.97 pp PA</text>
+  <line x1="60" y1="648" x2="1220" y2="648" stroke="#23324a" stroke-width="1"/>
+  <text x="60" y="674" class="f" font-size="12" fill="#64748b">Source: Borgata NJ/PA &amp; PartyCasino NJ help pages (199 US slots), Dec 26–27, 2026 UTC. Top 10 of 15 shown; 2 rounding diffs omitted.</text>
+  <text x="1220" y="674" text-anchor="end" class="m" font-size="12.5" font-weight="600" fill="#94a3b8">slotheatmap.com/press/ · CC BY 4.0</text>
+</svg>
