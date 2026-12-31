@@ -1,0 +1,305 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SlotHeatMap Regulated Slot RTP Public Data API",
+    "version": "2026-12-30",
+    "summary": "Read-only static JSON & CSV endpoints auditing theoretical online slot RTP across regulated casinos in USA, UK, Canada, Sweden, and Denmark.",
+    "description": "Primary-source theoretical Return to Player (RTP) audit by SlotHeatMap (slotheatmap.com). Every listing links directly to its dated public regulated operator URL. No authentication required; no live payout trackers or hot/cold signals.",
+    "contact": {
+      "name": "SlotHeatMap Editorial Desk",
+      "email": "corrections@slotheatmap.com",
+      "url": "https://slotheatmap.com/about/#corrections"
+    },
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "identifier": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://slotheatmap.com",
+      "description": "Production static open-data host"
+    }
+  ],
+  "externalDocs": {
+    "description": "SlotHeatMap Methodology & LLM Index",
+    "url": "https://slotheatmap.com/llms.txt"
+  },
+  "paths": {
+    "/data/summary.json": {
+      "get": {
+        "operationId": "getSummary",
+        "summary": "Get headline 5-country SlotHeatMap audit statistics & endpoint directory",
+        "responses": {
+          "200": {
+            "description": "Summary statistics JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/slots-index.json": {
+      "get": {
+        "operationId": "getSlotsIndex",
+        "summary": "Get compact index of all 608 audited slot editions across 17 regulated casinos",
+        "responses": {
+          "200": {
+            "description": "Compact slots index JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/slots/{slug}.json": {
+      "get": {
+        "operationId": "getSlotBySlug",
+        "summary": "Get full dated regulated casino RTP listings and quotable summary for one slot edition",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "blood-suckers"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Single slot audit JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/operators-index.json": {
+      "get": {
+        "operationId": "getOperatorsIndex",
+        "summary": "Get audit summary across all 17 regulated casino portals",
+        "responses": {
+          "200": {
+            "description": "Operators summary index JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/operators/{code}.json": {
+      "get": {
+        "operationId": "getOperatorByCode",
+        "summary": "Get every verified slot RTP listing for one regulated casino portal",
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "mecca-games-uk"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Single operator audit JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/top-spreads.json": {
+      "get": {
+        "operationId": "getTopSpreads",
+        "summary": "Get the top 25 widest verified cross-casino RTP spreads",
+        "responses": {
+          "200": {
+            "description": "Top spreads JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/tools-catalog.json": {
+      "get": {
+        "operationId": "getToolsCatalog",
+        "summary": "Get full combined slot + primary proof URL catalog powering SlotHeatMap interactive tools",
+        "responses": {
+          "200": {
+            "description": "Full tools catalog JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/operator-rtp.csv": {
+      "get": {
+        "operationId": "getCorePanelCsv",
+        "summary": "Download core OLG Ontario vs Svenska Spel Sweden overlap study CSV",
+        "responses": {
+          "200": {
+            "description": "UTF-8 CSV",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/global-rtp.csv": {
+      "get": {
+        "operationId": "getGlobalCsv",
+        "summary": "Download 5-country global slot RTP matrix CSV",
+        "responses": {
+          "200": {
+            "description": "UTF-8 CSV",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/uk-rtp.csv": {
+      "get": {
+        "operationId": "getUkCsv",
+        "summary": "Download UKGC slot RTP audit CSV (Mecca Games, MrQ & PlayOJO UK)",
+        "responses": {
+          "200": {
+            "description": "UTF-8 CSV",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/usa-rtp.csv": {
+      "get": {
+        "operationId": "getUsaCsv",
+        "summary": "Download USA regulated slot RTP CSV (Borgata NJ/PA & PartyCasino NJ)",
+        "responses": {
+          "200": {
+            "description": "UTF-8 CSV",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/canada-rtp.csv": {
+      "get": {
+        "operationId": "getCanadaCsv",
+        "summary": "Download Canada Ontario vs Alberta slot RTP CSV",
+        "responses": {
+          "200": {
+            "description": "UTF-8 CSV",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/ontario-listings.csv": {
+      "get": {
+        "operationId": "getOntarioCsv",
+        "summary": "Download Ontario same-day OLG vs Betty.ca CSV",
+        "responses": {
+          "200": {
+            "description": "UTF-8 CSV",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/rtp-months.csv": {
+      "get": {
+        "operationId": "getHistoryMonthsCsv",
+        "summary": "Download monthly longitudinal RTP history summary CSV",
+        "responses": {
+          "200": {
+            "description": "UTF-8 CSV",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

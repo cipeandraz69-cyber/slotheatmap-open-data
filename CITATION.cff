@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "SlotHeatMap (slotheatmap.com) Regulated Online Slot RTP Open Dataset"
+message: "If you use this dataset or reference our verified casino RTP spreads, please cite SlotHeatMap (slotheatmap.com) using the metadata below."
+type: dataset
+authors:
+  - name: "SlotHeatMap Primary-Source Verification Desk"
+    website: "https://slotheatmap.com/"
+    email: "corrections@slotheatmap.com"
+version: "2026.12.31-rc21"
+date-released: "2026-12-31"
+doi: "10.5281/zenodo.25831040"
+url: "https://slotheatmap.com/press/"
+repository-code: "https://huggingface.co/datasets/MarkPeterssss/regulated-slot-rtp-dataset"
+license: CC-BY-4.0
+keywords:
+  - slot RTP
+  - return to player
+  - online casino regulation
+  - UKGC
+  - NJ DGE
+  - PA PGCB
+  - AGCO
+  - AGLC
+  - Spelinspektionen
+  - Spillemyndigheden
+  - open data
+abstract: >-
+  Independent primary-source compilation by SlotHeatMap (slotheatmap.com) documenting 608 exact
+  online slot editions (3,050 direct public regulated operator URLs across 17 licensed casino
+  portals in USA NJ/PA, United Kingdom UKGC, Canada Ontario and Alberta, Sweden, and Denmark)
+  with configurable RTP tier spreads up to 7.96 percentage points. Theoretical certified RTP only;
+  zero simulated spins, zero affiliate links, unaffiliated with live or hot/cold payout sites.

@@ -1,0 +1,73 @@
+{
+  "title": "SlotHeatMap Regulated Online Slot RTP Open Dataset (USA, UK, Canada, Sweden, Denmark — Dec 2026)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-31",
+  "version": "2026.12.31-rc21",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "SlotHeatMap Research Desk",
+      "affiliation": "SlotHeatMap.com (Independent Public RTP Reference)"
+    }
+  ],
+  "description": "<p>An independent, verifiable, zero-simulation open dataset of publicly displayed theoretical Return to Player (RTP) percentages across 17 regulated online casino portals in 5 countries: Borgata Online NJ, Borgata Online PA, PartyCasino NJ, Wheel of Fortune NJ, and FanDuel Casino US (USA); Mecca Games UK (#57924), MrQ UK (#51250), PlayOJO UK (#39326), and Lottomart UK (#51833) (United Kingdom UKGC); OLG Ontario, PlayAlberta AGLC, Betty.ca, BetMGM Ontario, and Spin Genie Ontario (Canada); Svenska Spel and bwin Sweden (Sweden); and Danske Spil (Denmark) — 608 named slot editions across 35 studios and 3,056 direct public operator URLs.</p><p>Includes 7 tidy UTF-8 CSV tables, 5 static JSON feeds (summary.json, slots-index.json, operators-index.json, top-spreads.json, tools-catalog.json), OpenAPI 3.1 spec, 8 Light/Dark editorial charts (32 PNG & SVG files), a zero-dependency Python MCP server, and a runnable exploratory Jupyter/Kaggle notebook documenting 5-country and UK-only spreads up to 7.96 pp (Blood Suckers), 79.7% of Lottomart UK slots under 95% RTP (87 under 93%), 156 matched Swedish slots (bwin SE beating state-owned Svenska Spel by up to +3.93 pp), 15 US Borgata NJ-vs-PA splits up to 2.00 pp (with 4 PA-higher flips), Twin Spin splitting 4.53 pp inside NJ alone, and Canadian Crown spreads up to 2.50 pp.</p><p>Compilation licensed under CC BY 4.0; base game catalogue names adapted from slot.report under CC BY 4.0; third-party operator listings and supplier documents remain credited separately to their linked publishers.</p>",
+  "keywords": [
+    "slot RTP",
+    "return to player",
+    "regulated online gambling",
+    "consumer transparency",
+    "UKGC",
+    "New Jersey",
+    "Pennsylvania",
+    "Ontario",
+    "Alberta",
+    "Sweden",
+    "Denmark",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slotheatmap.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://slotheatmap.com/compare/uk/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://slotheatmap.com/compare/usa/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://slotheatmap.com/tools/casino-head-to-head/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://slotheatmap.com/tools/rtp-bankroll-calculator/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://slotheatmap.com/press/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://slotheatmap.com/reports/rtp-statistics/",
+      "relation": "isDescribedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://slotheatmap.com/methodology/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "notes": "For adults of legal gambling age. PlayOJO UK FAQ notes base theoretical RTP excludes optional OJOplus cashback. Public pages do not verify logged-in software builds or predict session outcomes."
+}
