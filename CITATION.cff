@@ -3,14 +3,14 @@ title: "SlotHeatMap (slotheatmap.com) Regulated Online Slot RTP Open Dataset"
 message: "If you use this dataset or reference our verified casino RTP spreads, please cite SlotHeatMap (slotheatmap.com) using the metadata below."
 type: dataset
 authors:
-  - name: "SlotHeatMap Primary-Source Verification Desk"
+  - name: "SlotHeatMap Research Desk"
     website: "https://slotheatmap.com/"
     email: "corrections@slotheatmap.com"
-version: "2026.12.31-rc21"
-date-released: "2026-12-31"
+version: "2027.01.01-rc28"
+date-released: "2027-01-01"
 doi: "10.5281/zenodo.25831040"
 url: "https://slotheatmap.com/press/"
-repository-code: "https://huggingface.co/datasets/MarkPeterssss/regulated-slot-rtp-dataset"
+repository-code: "https://github.com/slotheatmap-research/slotheatmap-open-data"
 license: CC-BY-4.0
 keywords:
   - slot RTP

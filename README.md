@@ -4,7 +4,7 @@
 [![Lottomart UK Audit](https://slotheatmap.com/badges/operators/lottomart-uk.svg)](https://slotheatmap.com/operators/lottomart-uk/)
 [![Mecca Games UK Audit](https://slotheatmap.com/badges/operators/mecca-games-uk.svg)](https://slotheatmap.com/operators/mecca-games-uk/)
 
-> **Independent Primary-Source Open Dataset (CC BY 4.0):** **608 exact online slot editions** and **3,050 clickable dated operator URLs** audited across **17 domestically regulated casino portals** in **5 countries** (USA NJ/PA, United Kingdom UKGC, Canada Ontario & Alberta, Sweden, Denmark). Theoretical base-game RTP only — zero simulated spins, zero affiliate links, unaffiliated with unrelated live or hot/cold payout sites.
+> **Independent Primary-Source Open Dataset (CC BY 4.0):** **608 exact online slot editions** and **3,056 clickable dated operator URLs** audited across **17 domestically regulated casino portals** in **5 countries** (USA NJ/PA, United Kingdom UKGC, Canada Ontario & Alberta, Sweden, Denmark). Theoretical base-game RTP only — zero simulated spins, zero affiliate links, unaffiliated with unrelated live or hot/cold payout sites.
 
 ## Headline December 2026 Findings
 1. **UKGC Post-40% Remote Gaming Duty Cuts:** Across 4 UKGC operators (**Mecca Games UK**, **MrQ UK**, **PlayOJO UK**, **Lottomart UK**), **79.7% of Lottomart UK's 222 audited slots sit below 95.0% RTP — and 87 (39.2%) drop below 93.0%** (`9k Yeti` 90.50% vs 97.0% = `6.50 pp`; `Big Bass Bonanza` 92.05% vs 96.71% = `4.66 pp`). *Blood Suckers* spans **7.96 pp inside the UK alone** (98.00% Mecca UK → 92.04% Lottomart UK → 90.04% PlayOJO UK base RTP, ~5× theoretical house edge).
@@ -22,12 +22,14 @@
 
 ## Archival Mirrors & Permanent DOI
 - **CERN / Zenodo Permanent DOI:** [`10.5281/zenodo.25831040`](https://doi.org/10.5281/zenodo.25831040) ([Zenodo Record](https://zenodo.org/records/25831040))
-- **Hugging Face Datasets:** [`MarkPeterssss/regulated-slot-rtp-dataset`](https://huggingface.co/datasets/MarkPeterssss/regulated-slot-rtp-dataset)
+- **OpenAlex Academic Record:** [`W7255370155`](https://openalex.org/W7255370155)
+- **Hugging Face Datasets:** [`slotheatmap/regulated-slot-rtp-dataset`](https://huggingface.co/datasets/slotheatmap/regulated-slot-rtp-dataset)
 - **Kaggle Datasets:** [`slotheatmap/regulated-online-slot-rtp-dataset-2026`](https://www.kaggle.com/datasets/slotheatmap/regulated-online-slot-rtp-dataset-2026)
 - **Canonical Web Reference & Press Pack:** [`https://slotheatmap.com/press/`](https://slotheatmap.com/press/)
+- **Interactive API Reference:** [`https://slotheatmap.com/api/`](https://slotheatmap.com/api/)
 
 ## Included in This Repository
-- `data/` — Full `rc21` UTF-8 CSVs (`uk-rtp.csv`, `usa-rtp.csv`, `canada-rtp.csv`, `global-rtp.csv`, `operator-rtp.csv`, `ontario-listings.csv`, `rtp-months.csv`) + JSON indices.
+- `data/` — Full UTF-8 CSVs (`uk-rtp.csv`, `usa-rtp.csv`, `canada-rtp.csv`, `global-rtp.csv`, `operator-rtp.csv`, `ontario-listings.csv`, `rtp-months.csv`) + JSON indices.
 - `charts/` — 16 publication-grade 2560×1440 Light & Dark PNG + SVG charts (8 studies × Light/Dark × PNG/SVG, CC BY 4.0).
 - `mcp_server/slotheatmap_mcp.py` — Zero-dependency Python stdio MCP server for Claude, Cursor & AI agents.
 - `notebooks/slotheatmap-uk-us-ca-se-rtp-eda-2026.ipynb` — Ready-to-run Kaggle / Jupyter EDA notebook.
